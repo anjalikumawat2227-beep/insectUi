@@ -126,6 +126,7 @@ main {
 
     & .third-Div {
         color: white;
+        text-align: left;
 
         & h1 {
             line-height: 0.5;
@@ -140,11 +141,16 @@ main {
             gap: 25px;
             position: relative;
             align-items: center;
-
+            gap: 80px
         }
     }
 }
 
+.about-Div{
+    border-left: 1px solid white;
+    padding: 20px;
+
+}
 .about {
     display: flex;
     align-items: center;
@@ -165,15 +171,18 @@ main {
 }
 
 .insect-beetle {
-     border-right: 1px solid beige;
-     padding-right: 25px;
-     
+  
 & img {
     position: absolute;
     background: transparent;
-    width: 140%;
-    left: -40px;
-    top: -50px
+    width: 40%;
+    left: -28px;
+        top: 58px;
+}
+& p{
+    position: absolute;
+    top: 75%;
+    left: 4%;
 }}
 
 .view-list{
